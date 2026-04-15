@@ -126,10 +126,6 @@
     if(hasAcne){ recommended.push('non-comedogenic SPF 30+'); recommended.push('acne-friendly ingredients like salicylic acid or benzoyl peroxide with patch testing'); }
     else recommended.push('broad-spectrum SPF 30+');
     if(hasSensitive) avoid.push('fragranced products');
-    const notes = [];
-    if(hasDry) notes.push('Dry-feeling skin usually needs a simple hydration-first routine.');
-    if(hasAcne) notes.push('Breakout-prone skin often does better with gentle acne ingredients and consistency.');
-    if(hasSensitive) notes.push('Sensitive skin usually benefits from fewer ingredients and less fragrance.');
     document.getElementById('summary').textContent = 'Starter educational report only. This is not a diagnosis and does not replace a dermatologist.';
     document.getElementById('recommended').innerHTML = recommended.map(x=>`<li>${x}</li>`).join('');
     document.getElementById('avoid').innerHTML = avoid.map(x=>`<li>${x}</li>`).join('');
